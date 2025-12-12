@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>可認養動物</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a href="index.html" class="nav__link">首頁</a>
+    <a href="animals.html" class="nav__link">可認養動物</a>
+    <a href="adopt.html" class="nav__link">我要認養</a>
+    <a href="contact.html" class="nav__link">聯絡我們</a>
+  </nav>
+
+  <div class="container">
+    <h1>🐾 可認養的毛孩們</h1>
+    <p style="text-align:center;">看看牠們的笑容，也許有一隻正等著你 💕</p>
+
+      <div class="gallery">
+  <!-- 潘同學 -->
+  <div class="animal-card">
+    <video id="vid" controls muted autoplay src="images/1ef09815-222c-4ee5-b5be-c08acdf3142d.mp4" alt="潘同學" class="animal-img" onclick="document.getElementById('info1').showModal()">
+    <p>🐶 潘同學</p>
+  </div>
+
+  <dialog id="info1" class="animal-dialog">
+    <h2>🐶 潘同學</h2>
+    <img src="images/螢幕擷取畫面 2025-11-07 010704.png"> <alt="潘同學" class="dialog-img">
+    <p>年齡：約 18 歲<br>個性：熟前i人，熟後病人(異類) <br>簡介：淡江電腦維修隊 ☀️<br>健康狀況：身高170，約55kg</p>
+    <button class="btn" onclick="this.closest('dialog').close()">關閉</button>
+  </dialog>
+
+  <!-- 蕭同學 -->
+  <div class="animal-card">
+    <video id="vid" controls muted autoplay src="images/63610e52-5ca7-4c18-a06d-d312e5e42a59.mp4" alt="蕭同學" class="animal-img" onclick="document.getElementById('info2').showModal()">
+    <p>🐾 蕭同學</p>
+  </div>
+
+  <dialog id="info2" class="animal-dialog">
+    <h2>🐾 蕭同學</h2>
+    <img src="images/螢幕擷取畫面 2025-11-07 012712.png" alt="蕭同學" class="dialog-img">
+    <p>年齡：約 18 歲<br>個性：純GAY、搞笑 <br>簡介：資管籃球系隊🐕🦺<br>健康狀況：身高173，約70kg</p>
+    <button class="btn" onclick="this.closest('dialog').close()">關閉</button>
+  </dialog>
+
+  <!-- 吳同學 -->
+  <div class="animal-card">
+    <video id="vid" controls muted autoplay src="images/794d28dc-44c3-4338-b453-243c79408648.mp4" alt="吳同學" class="animal-img" onclick="document.getElementById('info3').showModal()">
+    <p>🐾 吳同學</p>
+  </div>
+
+  <dialog id="info3" class="animal-dialog">
+    <h2>🐾 吳同學</h2>
+    <img src="images/螢幕擷取畫面 2025-11-07 014120.png" alt="吳同學" class="dialog-img">
+    <p>年齡：約 18 歲<br>個性：內向、有點害羞 <br>簡介：資管籃球系隊 🐕🦺<br>健康狀況：身高175，約90kg</p>
+    <button class="btn" onclick="this.closest('dialog').close()">關閉</button>
+  </dialog>
+
+  <!-- 黃同學 -->
+  <div class="animal-card">
+    <video id="vid" controls muted autoplay src="images/62fe9945-778e-4a7a-92a6-261088203c09.mp4" alt="黃同學" class="animal-img" onclick="document.getElementById('info4').showModal()">
+    <p>🐾 黃同學</p>
+  </div>
+
+  <dialog id="info4" class="animal-dialog">
+    <h2>🐾 黃同學</h2>
+    <img src="images/螢幕擷取畫面 2025-11-07 015409.png" alt="黃同學" class="dialog-img">
+    <p>年齡：約 18 歲<br>個性：外向、有點東西 <br>簡介：資管籃球系隊 🐕🦺<br>健康狀況：身高180，約80kg</p>
+    <button class="btn" onclick="this.closest('dialog').close()">關閉</button>
+  </dialog>
+
+  <!-- 陳同學 -->
+  <div class="animal-card">
+    <video id="vid" controls muted autoplay src="images/2db52639-0154-49cd-ade0-1796b4971b2b.mp4" alt="陳同學" class="animal-img" onclick="document.getElementById('info5').showModal()">
+    <p>🐾 陳同學</p>
+  </div>
+
+  <dialog id="info5" class="animal-dialog">
+    <h2>🐾 陳同學</h2>
+    <img src="images/AnyConv.com__2d62aa10-cdf0-4d24-937c-1db5c7310497.jpg" alt="陳同學" class="dialog-img">
+    <p>年齡：約 18 歲<br>個性：內向、有點意思 <br>簡介：淡江桌球社 🐕🦺<br>健康狀況：身高167，約57kg</p>
+    <button class="btn" onclick="this.closest('dialog').close()">關閉</button>
+  </dialog>
+</div>
+
+  </div>
+
+  <footer>
+    © 2025 幸福毛孩認養園地 | 傳遞愛，從認養開始 🐾
+  </footer>
+</body>
+</html>
